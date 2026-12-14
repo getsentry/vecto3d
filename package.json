@@ -28,7 +28,7 @@
     "@react-three/drei": "^10.7.8",
     "@react-three/fiber": "^9.7.0",
     "@react-three/postprocessing": "^3.0.5",
-    "@sentry/nextjs": "^11.14.0",
+    "@sentry/nextjs": "10.70.0",
     "@svgr/webpack": "^8.1.0",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/dompurify": "^3.2.0",
